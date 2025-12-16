@@ -1,0 +1,6 @@
+curl -X POST "http://localhost:8000/add-user" \
+     -H "Content-Type: application/json" \
+     -d '{
+       "username": "bob",
+       "password": "myplaintextpassword"
+     }'
